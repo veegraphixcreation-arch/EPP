@@ -1,0 +1,19 @@
+<script>
+
+const baseAppUrl = "https://script.google.com/macros/s/AKfycbxWbyStPUeoGos3fhOymilZTsRCO2IQjkirbUEK6rT2inMMjMnW3HG9dkn9__hur1qT/exec";
+
+const params = new URLSearchParams(window.location.search);
+
+if(params.has("partner")){
+    window.location.href =
+    baseAppUrl + "?partner=" + params.get("partner");
+}
+
+else if(params.has("token")){
+    window.location.href =
+    baseAppUrl + "?token=" + params.get("token");
+}
+
+</script>
+
+Loading...
